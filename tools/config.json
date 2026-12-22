@@ -1,0 +1,33 @@
+{
+ "n": 3830,
+ "name": "Visual Signals Audit",
+ "function": "accessibility evaluator for libras & visual signs with a local checklist and exportable report",
+ "palette": "#a78bfa",
+ "layout": "bench",
+ "port": 38300,
+ "defaults": [
+  32.0,
+  20.0,
+  5.0,
+  21.0
+ ],
+ "result": [
+  62.5,
+  12.0,
+  252.0,
+  41.67
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#a78bfa\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#a78bfa\"/></svg>"
+}
